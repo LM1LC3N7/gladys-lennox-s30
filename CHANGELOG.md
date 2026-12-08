@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Lennox (no logo: the terms of lennox.com forbid using their logos)
@@ -40,6 +42,7 @@ the notes of the version's GitHub Release.
   when the zone still runs; a start at the thermostat after it is never
   fought; it follows the thermostat to a new address.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-lennox-s30/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-lennox-s30/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-lennox-s30/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-lennox-s30/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-lennox-s30/releases/tag/v0.1.1
