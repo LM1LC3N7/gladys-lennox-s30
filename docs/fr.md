@@ -104,3 +104,5 @@ par une erreur serveur (5xx) met en pause les lectures et les commandes (1 minut
   l'attente de la file (`LongPollingTimeout=1`) viennent de lennoxs30api.
 - Le S40 n'est pas pris en charge (son identité diffère).
 - Pas de programmes, d'humidification ni de ventilation dans cette version.
+
+Lennox et son logo sont des marques de Lennox International Inc. Cette intégration est non officielle, sans lien avec Lennox International Inc. ni approuvée par Lennox International Inc.

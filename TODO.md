@@ -134,3 +134,4 @@ up to date at the end of every milestone.
   lower bound of `redirected` from 300 to 200 survives). One-line test.
 - r4 m18: CLAUDE.md still says "a new session only after a 4xx of the queue"; since r3 a 4xx of Connect,
   RequestData or Publish also opens one.
+- 2026-12-08 — Logo: forbidden; https://www.lennox.com/terms-and-conditions (Trademarks): use of the trademarks and logos displayed on the site is strictly prohibited without written permission; holder read in the footer: Lennox International Inc.

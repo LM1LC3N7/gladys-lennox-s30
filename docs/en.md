@@ -97,3 +97,5 @@ answering with a server error (5xx) pauses the reads and the commands (1 minute 
   (`LongPollingTimeout=1`) come from lennoxs30api.
 - The S40 is not supported (its identity differs).
 - No programs, humidification nor ventilation in this version.
+
+Lennox and its logo are trademarks of Lennox International Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lennox International Inc.

@@ -55,3 +55,5 @@ License 2.0, the same text as `LICENSE`.
 The HTTPS transport with its pin (`src/lennox/http.js`), the state publisher
 (`src/publisher.js`) and the shape of `src/store.js` and `src/app.js` come from
 gladys-sma-ev-charger (Apache-2.0, same author).
+
+Lennox and its logo are trademarks of Lennox International Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lennox International Inc.

@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Lennox (no logo: the terms of lennox.com forbid using their logos)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security
